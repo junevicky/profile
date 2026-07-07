@@ -1,0 +1,126 @@
+/* General Styling */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header{
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: left;
+}
+
+header h1{
+    margin-bottom: 10px;
+}
+
+nav{
+    margin: 15px 0;
+}
+
+nav a{
+    display: block;
+    text-decoration: none;
+    color: white;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #0ff1e2;
+}
+
+
+
+/* Sections */
+section{
+    padding: 10px;
+    margin: 10px 20px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+}
+
+section h2{
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+/* About */
+#about img{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 15px 0;
+}
+
+/* Skills */
+#skills ul{
+    margin-left: 20px;
+}
+
+/* Projects */
+article{
+    margin-top: 15px;
+}
+
+/* Contact */
+#contact p{
+    margin: 8px 0;
+}
+
+/* Footer */
+footer{
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Scroll to Top Button */
+#topBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #2c3e50;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+}
+
+#topBtn:hover{
+    background-color: #1a252f;
+}
+
+/* Responsive Design */
+@media (max-width:768px){
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    #about img{
+        width: 140px;
+        height: 140px;
+    }
+
+    section{
+        margin: 10px;
+        padding: 15px;
+    }
+}
